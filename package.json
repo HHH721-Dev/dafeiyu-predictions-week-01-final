@@ -1,0 +1,17 @@
+{
+  "name": "dafeiyu-predictions-week-01-final",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-contained Node 22 binary prediction-market bot for make.fun predicted-predictions-week-01 (standard library only).",
+  "scripts": {
+    "start": "node main.ts trade",
+    "bot": "node main.ts trade",
+    "boundary": "node main.ts",
+    "test": "node --test test/*.test.mjs",
+    "secret-scan": "node scripts/secret-scan.mjs"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

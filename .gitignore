@@ -1,0 +1,9 @@
+# Local secrets and runtime files must never be committed.
+.env
+.env.*
+*.env
+node_modules/
+transcripts.tar.gz
+bot.log
+*.log
+.DS_Store
